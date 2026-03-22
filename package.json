@@ -1,0 +1,14 @@
+{
+  "name": "job-validator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "openai": "^6.32.0"
+  }
+}
